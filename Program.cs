@@ -5,6 +5,9 @@ class Program
     static void Main(string[] args)
     {
         Console.WriteLine("hello everyone");
+
+        GreetWhite();
+        GreetBlack();
     }
 
     // Метод от разработчика White, который пришел ранее при слиянии
@@ -18,4 +21,5 @@ class Program
     {
         Console.WriteLine("hello black");
     }
+     
 }
